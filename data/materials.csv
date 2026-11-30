@@ -1,0 +1,24 @@
+# Materials library. All costs and carbon factors are sample and INDICATIVE.
+# Costs are sample SGD per unit, based on realistic Singapore construction patterns.
+# Carbon factors are indicative, based on commonly published ranges, rounded for a demo.
+# They are NOT certified product data, and they do NOT come from a specific database.
+# A real project needs supplier-specific EPDs. See README.md for the full note.
+id,name,group,unit,cost_sgd_per_unit,carbon_kgco2e_per_unit,note
+concrete-opc,Concrete OPC Grade 25,concrete,m3,165,350,Ordinary Portland cement concrete, the usual choice
+concrete-flyash,Concrete 30 percent fly ash Grade 25,concrete,m3,158,250,Fly ash replaces part of the cement, lower carbon
+concrete-recycled,Concrete recycled aggregate Grade 25,concrete,m3,160,280,Recycled aggregate in place of some virgin stone
+steel-rebar,Steel reinforcement,steel,kg,1.20,1.8,Standard reinforcement bar
+steel-recycled,Steel reinforcement recycled content,steel,kg,1.35,1.1,Higher recycled content, slightly dearer
+timber-structural,Timber frame structural softwood,frame,m3,850,120,Structural timber, needs dry storage and treatment
+bamboo-structural,Bamboo poles structural,frame,m3,420,40,Fast growing, strong in the right design, needs treatment
+brick-clay,Fired clay brick wall,wall,m2,85,65,Fired in a kiln, high heat, high carbon
+block-concrete,Concrete block wall,wall,m2,55,48,Standard concrete block
+block-earth,Compressed earth block wall,wall,m2,48,18,Compressed soil block, low fired energy
+plaster-cement,Cement plaster,plaster,m2,18,9,Standard cement plaster
+plaster-lime,Lime plaster,plaster,m2,22,4,Lime plaster, lower carbon, slower to set
+floor-timber,Timber floor boards,floor,m2,65,12,Timber boards on joists
+floor-screed,Concrete floor screed,floor,m2,28,22,Cement screed on slab
+insulation-mineral-wool,Mineral wool insulation,insulation,m2,18,6,Insulation for roof and walls
+roof-clay-tile,Clay roof tiles,roof,m2,45,20,Fired clay tiles
+roof-metal,Metal roof sheet recycled content,roof,m2,38,14,Light metal sheet, easy to fit
+paint-low-voc,Low VOC paint,paint,m2,12,1.5,Lower fume paint for inside walls
